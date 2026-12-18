@@ -44,4 +44,4 @@ O sistema permite o acionamento remoto sincronizado em tempo real (Web e Mobile)
    * `ESP32Servo` e `ServoEasing`
 3. Crie um *Device Template* no **Blynk.Console** com os *Datastreams* `V0` a `V10`.
 4. Insira seu `BLYNK_TEMPLATE_ID` e `BLYNK_TEMPLATE_NAME` no topo do arquivo `.ino`.
-5. Selecione a placa **ESP32 Dev Module** e faça o upload via cabo Micro-USB/Type-C.
+5. Selecione a placa **ESP32 Dev Module** e faça o upload via cabo Micro-USB/Type-C. 
