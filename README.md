@@ -5,7 +5,7 @@ Repositório oficial do Trabalho de Conclusão de Curso (TCC) do Curso Técnico 
 * **Autores:** [Breno Gurgel Braga Vieira](https://github.com/m1ratsu), [Davi Marques Brandão](https://github.com/davi-mb-crypto), [João Vitor Torres Lima](https://github.com/JoaoVT-X) e Wilson Neto Jesus Dias.
 * **Orientadores:** Prof. Marcelo de Oliveira Queiroz e Profa. Josiane Aparecida de Freitas.
 
-## Sobre o Projeto
+## Sobre o Projeto 
 O projeto consiste no desenvolvimento e validação em maquete física (escala 1:14) de um sistema de automação e gerenciamento elétrico residencial de baixo custo baseado no microcontrolador **ESP32 DevKit V1** e integrado à plataforma **Blynk IoT**.
 
 O sistema permite o acionamento remoto sincronizado em tempo real (Web e Mobile) de iluminação, carga em corrente alternada (127 V AC via relé) e acessos mecânicos (portão e trancas), além da telemetria simulada de consumo energético em Watts com registro histórico em nuvem.
