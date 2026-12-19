@@ -2,7 +2,7 @@
 
 Repositório oficial do Trabalho de Conclusão de Curso (TCC) do Curso Técnico Integrado em Automação Industrial — **IFMG Campus Itabirito (2026)**.
 
-* **Autores:** [Breno Gurgel Braga Vieira](https://github.com/m1ratsu), [Davi Marques Brandão](https://github.com/davi-mb-crypto), [João Vitor Torres Lima](https://github.com/JoaoVT-X) e Wilson Neto Jesus Dias.
+* **Autores:** [Breno Gurgel Braga Vieira](https://github.com/m1ratsu), [Davi Marques Brandão](https://github.com/davi-mb-crypto), [João Vitor Torres Lima](https://github.com/JoaoVT-X) e [Wilson Neto Jesus Dias](https://github.com/Wilson-teno).
 * **Orientadores:** Prof. Marcelo de Oliveira Queiroz e Profa. Josiane Aparecida de Freitas.
 
 ## Sobre o Projeto 
